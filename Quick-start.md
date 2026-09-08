@@ -16,6 +16,7 @@ You will be presented with many options, dont worry, these are mostly things you
 ### Round
 <img width="1173" height="174" alt="image" src="https://github.com/user-attachments/assets/4561675c-7db4-4175-8d21-099ab04709b7" />
 These are really set it and forget it settings
+
 * Time open: This sets the timer for your players to buzz (also sets scoring in JACK scoring mode)
 * Lock after buzz: Setting this locks all buzzers after the first buzz and lets you rule on it
 * Allow Re-Buzz: whether players should be able to Buzz in multiple times, THIS IS NOT A CHANGE YOUR ANSWER, THIS WILL COUNT SEPERATELY
@@ -23,6 +24,7 @@ These are really set it and forget it settings
 ### ANSWER INPUT
 <img width="1132" height="418" alt="image" src="https://github.com/user-attachments/assets/54d5f13a-95e6-437c-a3c6-4a9dd7241891" />
 Like it or not, this is your new best friend
+
 * Answer Mode: Have multiple choice button buzzers or text entry
 * Option count (Button mode only): How many choices to give players, 1,2,4,6,or 8
 * Correct Options/Correct answer text: Auto-resolve programming, in text mode, must match exactly (case insensitive)
@@ -41,7 +43,8 @@ Scoring mode: JACK\
 Scoring is based on the amount of time left when buzzed (15.24s = 1524 points, 1 point per .01 of a second)
 
 Scoring mode: Pick-A-Value\
-Scoring is based on a value players select, no decay\
+Scoring is based on a value players select, no decay
+
 * Additive: each player gets to add a value to the total
 * Highest Value: all players play, highest value gets selected as the value to play
 * Single-Player: One player plays (random or selected), the rest watch
@@ -52,8 +55,8 @@ Two modes of them, wow, amazing
 
 * Teams: Enable or nah
 * Team scoring:
-** Alliance: each player group shares a total, but plays the game on their own, equal teams HEAVILY reccomended
-** Team: each team gets one buzzer, special setting available in bingo and wendithappn, make sure teams are within earshot of eachother for this mode to be any sort of enjoyable
+* * Alliance: each player group shares a total, but plays the game on their own, equal teams HEAVILY reccomended
+* * Team: each team gets one buzzer, special setting available in bingo and wendithappn, make sure teams are within earshot of eachother for this mode to be any sort of enjoyable
 * Team assignments: Where you choose team assignments, THERE IS NO SOLO OPTION, PLAYERS MUST JOIN A TEAM IN BOTH MODES
 
 ### Coopertiton mode
@@ -75,7 +78,7 @@ Other cool stuff
 * Snark mode: Replaces Player text with snarky variants
 * Player buzzers: allows host to enable/disable certain players buzzers
 * Co-Host Password: The password to allow co-hosts to join
-** CO-HOSTS CANNOT CONTROL MINIGAMES, they can only control the main system
+* * CO-HOSTS CANNOT CONTROL MINIGAMES, they can only control the main system
 
 ### Special Questions
 <img width="1156" height="491" alt="image" src="https://github.com/user-attachments/assets/a0127317-8f05-4a41-90ba-753042946ec7" />
