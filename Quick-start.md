@@ -1,8 +1,8 @@
 # Quick start
 ## for the impatient host
 
-Go ahead and press "host game", type in your name and hit The big orange button
-<img width="681" height="546" alt="image" src="https://github.com/user-attachments/assets/12255161-3b87-4070-a07f-06f7a511a319" />
+Go ahead and press "host game", type in your name and hit the big orange button
+<img width="655" height="470" alt="image" src="https://github.com/user-attachments/assets/1b2eb044-82d6-4a95-b23e-3f20e7f45d47" />
 
 
 Congrats, you have created a room, go ahead and share your room code to your participants now, found at the top left
