@@ -55,8 +55,8 @@ Two modes of them, wow, amazing
 
 * Teams: Enable or nah
 * Team scoring:
- * Alliance: each player group shares a total, but plays the game on their own, equal teams HEAVILY reccomended
- * Team: each team gets one buzzer, special setting available in bingo and wendithappn, make sure teams are within earshot of eachother for this mode to be any sort of enjoyable
+* * Alliance: each player group shares a total, but plays the game on their own, equal teams HEAVILY reccomended
+* * Team: each team gets one buzzer, special setting available in bingo and wendithappn, make sure teams are within earshot of eachother for this mode to be any sort of enjoyable
 * Team assignments: Where you choose team assignments, THERE IS NO SOLO OPTION, PLAYERS MUST JOIN A TEAM IN BOTH MODES
 
 ### Coopertiton mode
@@ -71,7 +71,7 @@ this allows for each device to support up to 3 players, then it is alliance mode
 Other cool stuff
 
 * Screw mechanic: Uses 2015/2011 rules, once approved by host, timer lasts 5 seconds, winner steals 1000 points from loser, host always has these ready to go
-** Reopen buzzers after screw: If wrong, allow for other players to keep guessing
+* * Reopen buzzers after screw: If wrong, allow for other players to keep guessing
 * Show scores to all: Shows scores on player devices
 * Show scores on audence display: exactly what it sounds like
 * UI animations: Whether the background should go into rainbow mode when buzzers are open
