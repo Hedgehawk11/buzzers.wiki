@@ -61,10 +61,12 @@ Two modes of them, wow, amazing
 
 ### Coopertiton mode
 <img width="1153" height="169" alt="image" src="https://github.com/user-attachments/assets/f9254517-dcd0-4aa8-8b29-630642fafac3" />
-this allows for each device to support up to 3 players, then it is alliance mode, disables screws, re-buzz, and fibbage mode
+this allows for each device to support up to 3 players, then it is alliance mode, disables screws, re-buzz, disordats and fibbage mode
 
 * Coopertition mode: Enable or nah 
 * Allow group edits: Allow teams to edit groups mid game (leave this off unless needed)
+
+I am aware that in real old JACK games the disordat was playable with a coopertition like setup, unfortunately, that created a bit of a point gap, so I made the decision to disable disordats in coopertition mode 
 
 ### Misc
 <img width="1164" height="532" alt="image" src="https://github.com/user-attachments/assets/66dd9349-229f-4c11-abd2-92f461a9311c" />
@@ -73,7 +75,7 @@ Other cool stuff
 * Screw mechanic: Uses 2015/2011 rules, once approved by host, timer lasts 5 seconds, winner steals 1000 points from loser, host always has these ready to go
 * * Reopen buzzers after screw: If wrong, allow for other players to keep guessing
 * Show scores to all: Shows scores on player devices
-* Show scores on audence display: exactly what it sounds like
+* Show scores on audience display: exactly what it sounds like
 * UI animations: Whether the background should go into rainbow mode when buzzers are open
 * Snark mode: Replaces Player text with snarky variants
 * Player buzzers: allows host to enable/disable certain players buzzers
