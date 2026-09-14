@@ -57,7 +57,7 @@ Two modes of them, wow, amazing
 * Team scoring:
 * * Alliance: each player group shares a total, but plays the game on their own, equal teams HEAVILY reccomended
 * * Team: each team gets one buzzer, special setting available in bingo and wendithappn, make sure teams are within earshot of eachother for this mode to be any sort of enjoyable
-* Team assignments: Where you choose team assignments, THERE IS NO SOLO OPTION, PLAYERS MUST JOIN A TEAM IN BOTH MODES
+* Team assignments: Where you choose team assignments, THERE IS NO SOLO OPTION, PLAYERS MUST JOIN A TEAM IN BOTH MODES (I will add one soon though)
 
 ### Coopertiton mode
 <img width="1153" height="169" alt="image" src="https://github.com/user-attachments/assets/f9254517-dcd0-4aa8-8b29-630642fafac3" />
