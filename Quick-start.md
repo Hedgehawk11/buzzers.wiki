@@ -27,7 +27,7 @@ Like it or not, this is your new best friend
 
 * Answer Mode: Have multiple choice button buzzers or text entry
 * Option count (Button mode only): How many choices to give players, 1,2,4,6,or 8
-* Correct Options/Correct answer text: Auto-resolve programming, in text mode, must match exactly (case insensitive)
+* Correct Options/Correct answer text: Auto-resolve programming, in text mode, must match exactly, this has been moved down to the bottom (case insensitive)
 * Enabled buzzers (Button Mode Only): What OPTIONS are allowed to be entered in
 
 ### Scoring
